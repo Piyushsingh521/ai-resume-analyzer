@@ -1,0 +1,1334 @@
+{
+  "Technical": [
+    {
+      "question": "Explain a core concept in Python and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "Python",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using Python.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Python",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving Python?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Python",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing Python for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Python",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using Python?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Python",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in SQL and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "SQL",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using SQL.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "SQL",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving SQL?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "SQL",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing SQL for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "SQL",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using SQL?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "SQL",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in JavaScript and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "JavaScript",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using JavaScript.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "JavaScript",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving JavaScript?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "JavaScript",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing JavaScript for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "JavaScript",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using JavaScript?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "JavaScript",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in React and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "React",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using React.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "React",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving React?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "React",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing React for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "React",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using React?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "React",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in REST APIs and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "REST APIs",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using REST APIs.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "REST APIs",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving REST APIs?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "REST APIs",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing REST APIs for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "REST APIs",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using REST APIs?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "REST APIs",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in Git and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "Git",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using Git.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Git",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving Git?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Git",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing Git for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Git",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using Git?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Git",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in Docker and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "Docker",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using Docker.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Docker",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving Docker?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Docker",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing Docker for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Docker",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using Docker?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Docker",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in Kubernetes and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "Kubernetes",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using Kubernetes.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Kubernetes",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving Kubernetes?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Kubernetes",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing Kubernetes for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Kubernetes",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using Kubernetes?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Kubernetes",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in AWS and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "AWS",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using AWS.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "AWS",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving AWS?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "AWS",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing AWS for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "AWS",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using AWS?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "AWS",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in Linux and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "Linux",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using Linux.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Linux",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving Linux?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "Linux",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing Linux for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Linux",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using Linux?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "Linux",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in data structures and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "data structures",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using data structures.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "data structures",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving data structures?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "data structures",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing data structures for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "data structures",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using data structures?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "data structures",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in algorithms and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "algorithms",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using algorithms.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "algorithms",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving algorithms?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "algorithms",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing algorithms for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "algorithms",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using algorithms?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "algorithms",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in machine learning and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "machine learning",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using machine learning.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "machine learning",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving machine learning?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "machine learning",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing machine learning for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "machine learning",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using machine learning?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "machine learning",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in statistics and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "statistics",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using statistics.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "statistics",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving statistics?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "statistics",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing statistics for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "statistics",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using statistics?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "statistics",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in testing and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "testing",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using testing.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "testing",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving testing?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "testing",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing testing for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "testing",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using testing?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "testing",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in system design and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "system design",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using system design.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "system design",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving system design?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "system design",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing system design for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "system design",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using system design?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "system design",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in network security and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "network security",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using network security.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "network security",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving network security?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "network security",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing network security for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "network security",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using network security?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "network security",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in data pipelines and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "data pipelines",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using data pipelines.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "data pipelines",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving data pipelines?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "data pipelines",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing data pipelines for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "data pipelines",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using data pipelines?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "data pipelines",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in accessibility and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "accessibility",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using accessibility.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "accessibility",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving accessibility?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "accessibility",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing accessibility for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "accessibility",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using accessibility?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "accessibility",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Explain a core concept in database transactions and demonstrate it with an example.",
+      "category": "Technical",
+      "difficulty": "Easy",
+      "skill": "database transactions",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "Describe a practical problem you solved using database transactions.",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "database transactions",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you diagnose a failure in a solution involving database transactions?",
+      "category": "Technical",
+      "difficulty": "Medium",
+      "skill": "database transactions",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "What tradeoffs would you evaluate when choosing database transactions for a project?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "database transactions",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    },
+    {
+      "question": "How would you test and measure the reliability of a solution using database transactions?",
+      "category": "Technical",
+      "difficulty": "Hard",
+      "skill": "database transactions",
+      "tip": "Explain the concept, a concrete example, tradeoffs, and how you would verify the outcome."
+    }
+  ],
+  "Behavioral": [
+    {
+      "question": "Tell me about a time you handled a missed deadline.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a missed deadline?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a disagreement with a teammate.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a disagreement with a teammate?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled an ambiguous requirement.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with an ambiguous requirement?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a production incident.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a production incident?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled critical feedback.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with critical feedback?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a failed experiment.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a failed experiment?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a difficult stakeholder.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a difficult stakeholder?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled competing priorities.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with competing priorities?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled an unfamiliar tool.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with an unfamiliar tool?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a team member needing help.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a team member needing help?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a change in project scope.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a change in project scope?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a quality issue.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a quality issue?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled limited resources.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with limited resources?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a communication breakdown.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a communication breakdown?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a security concern.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a security concern?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a technical debt decision.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a technical debt decision?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a customer complaint.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a customer complaint?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled an estimation error.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with an estimation error?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled a handover between teams.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with a handover between teams?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "Tell me about a time you handled an unexpected dependency.",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    },
+    {
+      "question": "What did you learn from dealing with an unexpected dependency?",
+      "category": "Behavioral",
+      "difficulty": "Medium",
+      "tip": "Use a truthful STAR example and explain your own contribution."
+    }
+  ],
+  "Situational": [
+    {
+      "question": "How would you respond to a missed deadline during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a missed deadline?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a disagreement with a teammate during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a disagreement with a teammate?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to an ambiguous requirement during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing an ambiguous requirement?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a production incident during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a production incident?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to critical feedback during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing critical feedback?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a failed experiment during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a failed experiment?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a difficult stakeholder during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a difficult stakeholder?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to competing priorities during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing competing priorities?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to an unfamiliar tool during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing an unfamiliar tool?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a team member needing help during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a team member needing help?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a change in project scope during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a change in project scope?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a quality issue during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a quality issue?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to limited resources during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing limited resources?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a communication breakdown during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a communication breakdown?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a security concern during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a security concern?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a technical debt decision during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a technical debt decision?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a customer complaint during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a customer complaint?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to an estimation error during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing an estimation error?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to a handover between teams during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing a handover between teams?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you respond to an unexpected dependency during your first month?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    },
+    {
+      "question": "How would you prioritize actions when facing an unexpected dependency?",
+      "category": "Situational",
+      "difficulty": "Medium",
+      "tip": "Clarify constraints, compare options, and explain your next action."
+    }
+  ],
+  "Resume-Specific": [
+    {
+      "question": "Walk me through your most recent project and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your most recent project demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your internship and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your internship demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your academic coursework and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your academic coursework demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through a skill listed on your resume and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from a skill listed on your resume demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your portfolio and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your portfolio demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your final-year project and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your final-year project demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your leadership experience and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your leadership experience demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your volunteer work and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your volunteer work demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your certification and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your certification demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through a measurable achievement and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from a measurable achievement demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through a collaboration example and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from a collaboration example demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "Walk me through your career objective and your personal contribution.",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    },
+    {
+      "question": "What evidence from your career objective demonstrates your readiness for this role?",
+      "category": "Resume-Specific",
+      "difficulty": "Medium",
+      "tip": "Only discuss experience you actually have; say when an example does not apply."
+    }
+  ]
+}

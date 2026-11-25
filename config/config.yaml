@@ -1,0 +1,57 @@
+app:
+  title: AI Resume Analyzer
+  version: 0.1.0
+  theme: dark
+  language: en
+  local_only: true
+
+ocr:
+  tesseract_path: null
+  poppler_path: null
+  dpi: 300
+  languages: eng
+  min_text_characters: 50
+
+ats:
+  weights:
+    keyword_match: 0.55
+    section_completeness: 0.20
+    formatting: 0.08
+    quantification: 0.07
+    action_verbs: 0.05
+    length: 0.05
+  optimal_word_count: [400, 800]
+  # Ordered model inputs; the last two are auxiliary features, not extra weights.
+  feature_names:
+    - keyword_overlap_ratio
+    - section_completeness
+    - format_score
+    - has_quantification
+    - action_verb_ratio
+    - word_count_normalized
+    - skill_match_ratio
+    - experience_relevance
+
+models:
+  section_classifier: models/trained/section_classifier.pkl
+  tfidf_vectorizer: models/trained/tfidf_vectorizer.pkl
+  ats_regressor: models/trained/ats_regressor.pkl
+  spacy_model: en_core_web_sm
+  random_state: 42
+
+speech:
+  model_path: models/vosk-model-small-en-us-0.15
+  sample_rate: 16000
+  max_recording_seconds: 120
+
+database:
+  path: data/analyzer.db
+
+uploads:
+  directory: data/uploads
+  allowed_extensions: [pdf, docx, png, jpg, jpeg]
+  max_size_mb: 10
+
+output:
+  directory: output
+  formats: [pdf, docx]

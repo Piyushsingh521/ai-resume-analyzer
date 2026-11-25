@@ -1,0 +1,14 @@
+{
+  "STAR": {
+    "situation": "Describe the context briefly.",
+    "task": "State your responsibility and goal.",
+    "action": "Explain the actions you personally took.",
+    "result": "Describe the actual outcome; use verified metrics only."
+  },
+  "technical": [
+    "Definition",
+    "Example",
+    "Tradeoffs",
+    "Verification"
+  ]
+}

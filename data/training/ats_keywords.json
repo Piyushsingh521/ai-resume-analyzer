@@ -1,0 +1,66 @@
+{
+  "software": [
+    "software development",
+    "REST APIs",
+    "testing",
+    "Git",
+    "Agile",
+    "CI/CD",
+    "system design"
+  ],
+  "data_science": [
+    "Python",
+    "SQL",
+    "machine learning",
+    "statistics",
+    "feature engineering",
+    "model evaluation"
+  ],
+  "cloud": [
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "monitoring",
+    "incident response"
+  ],
+  "security": [
+    "risk assessment",
+    "threat modeling",
+    "vulnerability assessment",
+    "network security",
+    "incident response"
+  ],
+  "marketing": [
+    "SEO",
+    "campaign management",
+    "market research",
+    "conversion optimization",
+    "Google Analytics"
+  ],
+  "finance": [
+    "financial analysis",
+    "budgeting",
+    "forecasting",
+    "valuation",
+    "accounting",
+    "risk management"
+  ],
+  "design": [
+    "user research",
+    "prototyping",
+    "wireframing",
+    "usability testing",
+    "accessibility",
+    "Figma"
+  ],
+  "management": [
+    "stakeholder management",
+    "leadership",
+    "planning",
+    "resource allocation",
+    "Agile",
+    "communication"
+  ]
+}
